@@ -32,7 +32,7 @@ search_full_content: false
 # --- Autor (barra lateral) -------------------------------------------
 author:
   name: *name
-  # avatar: "/assets/images/profile.jpg"   # sube tu foto a assets/images/ y quita el '#'
+avatar: "/assets/files/profile-pic.png"
   bio: "Ph.D. in Languages and Cultures, Purdue University. I study the dictator novel, political violence, and the aesthetics of cruelty in Latin American literature."
   location: "West Lafayette, IN"
   links:
