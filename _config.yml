@@ -2,7 +2,7 @@
 #  Sitio académico de Jhon Quiroga Varón
 #  Jekyll + Minimal Mistakes (remote theme), compatible con GitHub Pages
 # =====================================================================
-#  ANTES DE PUBLICAR: reemplaza banano22 por tu nombre de usuario de
+#  ANTES DE PUBLICAR: reemplaza jhonquirog por tu nombre de usuario de
 #  GitHub (aparece en `url`, `repository` y en el enlace de GitHub).
 #  Tras editar este archivo, GitHub Pages reconstruye el sitio solo.
 # =====================================================================
@@ -18,9 +18,9 @@ title_separator: "|"
 subtitle: "Latin American Literature"
 name: &name "Jhon Quiroga Varón"
 description: &description "Scholar of Latin American literature. Ph.D., Purdue University. The dictator novel, political violence, and the aesthetics of cruelty."
-url: "https://banano22.github.io"   # sin barra al final
-baseurl: ""                           # déjalo vacío si el repo se llama banano22.github.io
-repository: "banano22/banano22.github.io"
+url: "https://jhonquirog.github.io"   # sin barra al final
+baseurl: ""                           # déjalo vacío si el repo se llama jhonquirog.github.io
+repository: "jhonquirog/jhonquirog.github.io"
 teaser: # imagen por defecto para tarjetas (opcional)
 logo:   # logo pequeño en la barra superior (opcional)
 masthead_title: "Jhon Quiroga Varón"
@@ -32,7 +32,7 @@ search_full_content: false
 # --- Autor (barra lateral) -------------------------------------------
 author:
   name: *name
-avatar: "/assets/files/profile-pic.png"
+  # avatar: "/assets/images/profile.jpg"   # sube tu foto a assets/images/ y quita el '#'
   bio: "Ph.D. in Languages and Cultures, Purdue University. I study the dictator novel, political violence, and the aesthetics of cruelty in Latin American literature."
   location: "West Lafayette, IN"
   links:
@@ -55,7 +55,7 @@ avatar: "/assets/files/profile-pic.png"
     #   url: "https://www.linkedin.com/in/TU-PERFIL"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/banano22"
+      url: "https://github.com/jhonquirog"
     - label: "CV (PDF)"
       icon: "fas fa-fw fa-file-pdf"
       url: "/assets/files/CV_Jhon_Quiroga_Varon.pdf"
@@ -68,7 +68,7 @@ footer:
       url: "mailto:quirovar@hotmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/banano22"
+      url: "https://github.com/jhonquirog"
 
 # --- Lectura / procesamiento -----------------------------------------
 include:
